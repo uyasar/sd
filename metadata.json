@@ -1,0 +1,6 @@
+{
+  "name": "Satranç Akademi",
+  "description": "Çocuklar ve yetişkinler için interaktif satranç dersleri, AI destekli oyun analizi, lichess/chess.com entegrasyonu ve yönetim paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
